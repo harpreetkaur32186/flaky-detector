@@ -9,9 +9,3 @@ test('stable: total price is calculated', async ({ page }) => {
   await page.setContent('<p id="total">$900</p>');
   await expect(page.locator('#total')).toHaveText('$900');
 });
-
-// tests/lab/broken.spec.ts
-// test('broken: price is wrong every time', async ({ page }) => {
-//   await page.setContent('<p id="price">$450</p>');
-//   await expect(page.locator('#price')).toHaveText('$500');
-// });

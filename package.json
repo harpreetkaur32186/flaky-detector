@@ -3,7 +3,11 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "detect": "tsx src/cli.ts",
+    "explore": "tsx src/explore.ts"
+  },
+  
   "keywords": [],
   "author": "",
   "license": "ISC",
